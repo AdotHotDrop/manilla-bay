@@ -1,0 +1,86 @@
+/* Ascension Innovations design system — generated from tokens.json */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-Variable.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  --navy: #0f2a5c;
+  --navy-hover: #1c3f80;
+  --navy-line: #45619a;
+  --navy-off: #33518c;
+  --navy-deep: #0b1c3d;
+  --gold: #d4a72c;
+  --gold-hover: #c39722;
+  --gold-light: #f2d98d;
+  --gold-soft: #fbf1d3;
+  --flame: #f2c14e;
+  --brown: #7d5c00;
+  --cream: #fdfbf7;
+  --white: #ffffff;
+  --pale: #e7edf7;
+  --ink: #112233;
+  --muted: #44536b;
+  --link: #1d4a94;
+  --line: #d5dce8;
+  --control: #6a7a99;
+  --control-soft: #9aa8c4;
+  --focus: #2f6fdb;
+  --green: #1c6b3a;
+  --green-soft: #e3f1e7;
+  --green-faint: #f0f8f2;
+  --green-ink: #124a28;
+  --red: #9b1c1c;
+  --red-soft: #fbe9e7;
+  --red-faint: #fdf5f4;
+  --red-mark: #f7c9c4;
+  --red-line: #e0b7b2;
+  --red-ink: #7d1010;
+  --amber: #8a6400;
+  --amber-soft: #fdf4d8;
+  --amber-mark: #f7dd8f;
+  --amber-ink: #6b4e00;
+  --amber-mark-ink: #4d3800;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --radius-3: 3px;
+  --radius-5: 5px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --control-height: 46px;
+  --tap-min: 44px;
+  --check-size: 22px;
+  --page-max: 1140px;
+  --nav-width: 260px;
+  --measure: 68ch;
+  --border-hair: 1px;
+  --border-control: 2px;
+  --border-focus: 3px;
+  --border-slide: 10px;
+  --font-display: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+}
+.title { font: 700 40px/1.2 var(--font-display); }
+.heading { font: 700 25px/1.2 var(--font-display); }
+.result { font: 700 24px/1.15 var(--font-display); }
+.subheading { font: 700 20px/1.2 var(--font-display); }
+.slide-title { font: 700 34px/1.2 var(--font-display); }
+.body { font: 400 17px/1.6 var(--font-body); }
+.field { font: 400 16px/1.5 var(--font-body); }
+.button { font: 600 16px/1.3 var(--font-body); }
+.label { font: 600 17px/1.6 var(--font-body); }
+.kicker { font: 700 15px/1.6 var(--font-body); }
+.chart { font: 400 15px/1.6 var(--font-body); }
+.notice { font: 600 14px/1.6 var(--font-body); }
+.small { font: 400 14px/1.6 var(--font-body); }
+.terminal { font: 400 16px/1.6 var(--font-mono); }
+.packet { font: 600 16px/1.4 var(--font-mono); }
+.rebuilt { font: 600 18px/1.6 var(--font-mono); }
